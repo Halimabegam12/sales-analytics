@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analysing sales performance by region, product category, sales representative, channel and customer type.
 
-![Sales Data Analytics Dashboard](dashboard/sales_dashboard.png)
+![Sales Data Analytics Dashboard](dashboard/sales_analytics.png)
 
 ## Dataset
 Public sales dataset from Kaggle: [add dataset name and link here]. 1,000 transactions across 4 regions, 4 product categories and 5 sales representatives, covering January to December.
